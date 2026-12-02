@@ -15,7 +15,7 @@ This is the optical invariant with one loop orientation reversed. The [optical r
 
 ## A midpoint flip and its charged implementation
 
-Flip the sign on one triangle at the midpoint. After removing a terminal scalar phase, a bridge crossing at normalized time $`x`$ acquires the sign $`g(x)=+1`$ for $`x<1/2`$ and $`-1`$ for $`x>1/2`$. The time-ordering volumes give the three-hop moment and the two four-hop moments
+Flip the sign on one triangle at the midpoint. After removing a terminal scalar phase, a bridge crossing at normalized time $`x`$ acquires the sign $`g(x)=+1`$ for $`x\lt 1/2`$ and $`-1`$ for $`x\gt 1/2`$. The time-ordering volumes give the three-hop moment and the two four-hop moments
 
 ```math
 \begin{aligned}
@@ -27,7 +27,7 @@ Flip the sign on one triangle at the midpoint. After removing a terminal scalar 
 
 Thus $`U_{vs}=t^4(B-A)/64+O(t^5)`$ and the target click has probability $`t^8(1-q)/2048+O(t^9)`$. Distinct fixed axes give separated click coefficients when their dot products differ and both loop angles are noncentral. Counting these rare clicks takes order $`t^{-8}`$ fresh shots at fixed error. For the converse, the Hilbert–Schmidt Gram matrices of transports with at most three hops agree between hypotheses. This aligns the corresponding partial amplitudes by an isometry, leaving a difference of order $`t^4`$ in the square roots of site probabilities. A uniform bound of order $`t^8`$ on one-shot squared Hellinger distance follows.
 
-With a finite on-site drive, write $`m=t\sup_{u,j}|D_j(u)|`$. Triangle-common potentials attain the cancellation at the least cap $`m=4.39816155304185\ldots`$, the root in $`(\pi,3\pi/2)`$ of $`2m^3-3\pi m^2+\pi^3-6\pi=0`$. At that cap, opposite saturated potentials on the central portion of the shot produce a clipped relative phase ramp. Independent sitewise potentials achieve the same shot law at $`m=\pi`$ with three equal time intervals and a different spatial sign cut in each. The sitewise least cap is characterized by an exact algebraic sequence with certified bounds $`2.6615<m_{\mathrm{site}}\leq\pi`$. Equality with $`\pi`$ remains open. [Drive threshold and proof](https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/main/science/relative-axis-drive.md)
+With a finite on-site drive, write $`m=t\sup_{u,j}|D_j(u)|`$. Triangle-common potentials attain the cancellation at the least cap $`m=4.39816155304185\ldots`$, the root in $`(\pi,3\pi/2)`$ of $`2m^3-3\pi m^2+\pi^3-6\pi=0`$. At that cap, opposite saturated potentials on the central portion of the shot produce a clipped relative phase ramp. Independent sitewise potentials achieve the same shot law at $`m=\pi`$ with three equal time intervals and a different spatial sign cut in each. The sitewise least cap is characterized by an exact algebraic sequence with certified bounds $`2.6615\lt m_{\mathrm{site}}\leq\pi`$. Equality with $`\pi`$ remains open. [Drive threshold and proof](https://github.com/GoGoKo699/Quantum-Flux-Observability/blob/main/science/relative-axis-drive.md)
 
 ## Two resource questions on the same graph
 
