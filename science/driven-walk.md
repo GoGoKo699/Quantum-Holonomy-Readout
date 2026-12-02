@@ -7,11 +7,11 @@ The eight-step mixed loop in the [optical threshold proof](threshold.md) also co
 Choose peripheral sites $`s,v`$ on opposite triangles and gauge the three-edge path between them to the identity. Let $`A`$ and $`B`$ be the transports of the four-edge paths that detour on the left and right, respectively. Fix the orientations and write $`\eta`$ for the dot product of the axes of $`A`$ and $`B`$ in this gauge. Then
 
 ```math
-q=\tfrac12\operatorname{tr}(A^\dagger B)
+q=\tfrac12\mathrm{tr}(A^\dagger B)
 =\cos\alpha\cos\beta+\eta\sin\alpha\sin\beta.
 ```
 
-This is the optical invariant with one loop orientation reversed. The [optical receiver](receiver.md) uses the trace of the corresponding oriented closed walk. Its score is formed by pairing consecutive steps at their common station. In the walk experiment the site probability is $`\operatorname{tr}(U_{vs}^\dagger U_{vs})/2`$. Its interference terms concatenate a path with the reverse of another and take the trace. To depend on both axes, one such closed walk needs three edges on each triangle and two bridge crossings. Shorter walks reduce to a single loop or to the identity, whose traces agree at fixed individual spectra.
+This is the optical invariant with one loop orientation reversed. The [optical receiver](receiver.md) uses the trace of the corresponding oriented closed walk. Its score is formed by pairing consecutive steps at their common station. In the walk experiment the site probability is $`\mathrm{tr}(U_{vs}^\dagger U_{vs})/2`$. Its interference terms concatenate a path with the reverse of another and take the trace. To depend on both axes, one such closed walk needs three edges on each triangle and two bridge crossings. Shorter walks reduce to a single loop or to the identity, whose traces agree at fixed individual spectra.
 
 ## A midpoint flip and its charged implementation
 
