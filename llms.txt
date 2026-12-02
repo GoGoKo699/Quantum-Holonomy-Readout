@@ -9,6 +9,7 @@ The repository studies the number of polarized photons needed in a common unknow
 - [Optical receiver and delay construction](science/receiver.md)
 - [Visibility, state-window sample cost and optical imperfections](science/robustness.md)
 - [Four-mode noncommutation example](science/noncommutation.md)
+- [Driven-walk comparison](science/driven-walk.md) — the same mixed trace in a site-only acquisition model with charged scalar control.
 - [Learning route and educational source](learning/README.md)
 - [Eight-photon example](learning/WALKTHROUGH.md)
 - [30 milestones](learning/MILESTONES.md)

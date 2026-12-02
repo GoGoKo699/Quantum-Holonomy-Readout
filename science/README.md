@@ -10,5 +10,6 @@ Two gauge-invariant polarization loop spectra leave one question unanswered. Wha
 | How many windows are needed and how do imperfections affect the score? | [Acquisition cost, drift and loss](robustness.md) |
 | Can higher-dimensional noncommutation require more copies? | [Sharp four-mode example](noncommutation.md) |
 | Which ingredients are inherited? | [Related work](../references/RELATED_WORK.md) |
+| How does the mixed trace appear with one driven walker? | [Driven-walk comparison](driven-walk.md) |
 
 For the smallest separated example, follow the [eight-photon walkthrough](../learning/WALKTHROUGH.md). The [verification guide](../verification/README.md) lists reproducible finite checks alongside their scope.

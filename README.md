@@ -13,6 +13,10 @@ Two triangles joined by one edge need **eight photons**. A local receiver pairs 
 
 The source supplies one spatially delocalized photon per selected bin. Each frame stays fixed across the full window. The receiver delays short pairs within that window. Its exact score law makes the small accepted-event probability and the weak-visibility cost explicit.
 
+## The same trace in a driven walk
+
+[Quantum-Flux-Observability](https://github.com/GoGoKo699/Quantum-Flux-Observability) connects the mixed-loop trace to a different detector. A single walker with maximally mixed polarization records only its arrival site. A midpoint scalar flip cancels the direct three-hop amplitude and exposes interference between two four-hop detours. The [driven-walk comparison](science/driven-walk.md) explains the connection and the time and drive resources it uses.
+
 ## Read the result
 
 | What to read | Where to start |

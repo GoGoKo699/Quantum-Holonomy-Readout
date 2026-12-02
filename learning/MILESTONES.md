@@ -307,3 +307,7 @@ Use the [Bartlett–Rudolph–Spekkens bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.
 **Dependencies and connections.** M01–M29. Connect graph geometry to the operational resources of polarized-light readout.
 
 **Sources.** [Model](../science/model.md) · [Converse](../science/threshold.md) · [Receiver](../science/receiver.md) · [Robustness](../science/robustness.md)
+
+## Extension to a driven walker
+
+Revisit M17–M18 by finding the first internal trace that changes in a site-probability path pair. For M24–M25, split the mixed walk into two four-hop routes and compare the resulting rare site click with the photon score. [Short-time walk bridge](SZIGETI_WALK_BRIDGE.md) · [Driven-walk comparison](../science/driven-walk.md)
